@@ -11,3 +11,4 @@
 * Create a branch from [main](https://github.com/Apra-Labs/ApraPipes/) repo and push your changes in the branch
 * Create pull request from the new branch and assign a reviewer.
 * Update branch from main whenever needed
+* After all checks pass feel free to merge your changes to main
