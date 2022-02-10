@@ -1,3 +1,44 @@
+# Coding style and naming conventions
+## Code style and Checks before raising PRs
+### Module Properties
+* No hardcoding
+* Dynamic support to change properties
+
+### Style
+* Core logic should be in Detail class
+* No declarations in .h file - only base class methods overriding is allowed
+* Use mCamelCase
+* Format the code using ctrl+shift+I
+* No unused variables, unused header files
+* No Commented Codes
+* If any Detail class variable has to be accessed in module, don't use set, get - make the variables public
+
+### Performance
+* No memcopy unless it is unavoidable
+* Initialize everything in init
+* Destroy everything in term
+* Use object pool for temporary variables
+
+### Unit Tests
+* Test for each supported color format
+* If output is image - use saveorcompare
+* Always use FileReader as input for transform modules
+* Use step rather than pipeline.run_all_threaded()
+* Test for dynamic change of props and validation
+* Use external sink module wherever applicable
+* Unit test should not have sleep
+
+## Naming conventions
+Name classes and modules as follows
+[Name][Src/Xform/Sink]{_OptionalPlatform} e.g.
+AudioRecordSrc
+AffineXform_NPPI
+etc.
+A platform variant should be created in very rare scenario. As far as possible we should try to 
+1. Consolidate all platform variants into a single Module 
+2. Offer a common interface 
+3. Learn the users intentions via input/output pins or have explicit option about which variant to use.
+ 
 # Step to Contribute to apraPipes :- External Contributers
 * Make your own [fork](https://docs.github.com/en/github/collaborating-with-pull-requests/working-with-forks/about-forks)
 * Create a new branch for every feature/module
