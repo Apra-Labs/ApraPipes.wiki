@@ -4,6 +4,7 @@
 * No hardcoding
 * Dynamic support to change properties
 
+
 ### Style
 * Core logic should be in Detail class
 * No declarations in .h file - only base class methods overriding is allowed
@@ -29,15 +30,25 @@
 * Unit test should not have sleep
 
 ## Naming conventions
-Name classes and modules as follows
-[Name][Src/Xform/Sink]{_OptionalPlatform} e.g.
-AudioRecordSrc
-AffineXform_NPPI
-etc.
+
+**Name modules classes as follows**
+
+[Name][Src/Xform/Sink]{_OptionalPlatform} 
+
+e.g.
+* AudioRecordSrc
+* AffineXform_NPPI
+* etc.
+
 A platform variant should be created in very rare scenario. As far as possible we should try to 
-1. Consolidate all platform variants into a single Module 
-2. Offer a common interface 
-3. Learn the users intentions via input/output pins or have explicit option about which variant to use.
+1. Consolidate all platform variants into a single module
+1. Offer a common interface
+1. Learn the users intentions via input/output pins or have explicit option about which variant to use.
+
+**Name modules properties as follows**
+
+Module properties should be named exactly like this: \<ModuleName\>Props. This will be used in automation very soon
+
  
 # Step to Contribute to apraPipes :- External Contributers
 * Make your own [fork](https://docs.github.com/en/github/collaborating-with-pull-requests/working-with-forks/about-forks)
