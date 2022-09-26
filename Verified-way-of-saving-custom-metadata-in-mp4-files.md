@@ -28,7 +28,7 @@ Any other metadata given by user can be saved in the user data box (`udata`) box
 
 
         /* Or add a new custom tag with the corresponding hex representation of all character's ascii value, like following */
-        /* Note that first char will be ignored because while reading a mask (0xFFFF) on last 24 bits will be applied */
+        /* Note that first char will be ignored because while reading a mask (0xFFFFFF) on last 24 bits will be applied */
         #define MP4_METADATA_TAG_TYPE_STS           0x00737473 /* ".sts" */
         
     2.2 In `mp4_box_reader.cpp/mp4_box_meta_data_read`, add the custom tag in the switch case:
