@@ -2,7 +2,7 @@ The header of a mp4 file (`moov`) box has movie header(`mvhd`) and track headers
 
 Any other metadata given by user can be saved in the user data box (`udata`) box. 
 - Inside the `moov/udata` there is a `meta` box. 
-- Each meta box has a given structure: `hdlr` and `ilst`. The `ilst` box is a item list box similar to <li> box in html or map in programming. 
+- Each meta box has a given structure: `hdlr` and `ilst`. The `ilst` box is a item list box similar to `<li>` box in html or map in programming. 
 - Each element in `ilst` has a key box which has the `data` box. 
 - The value is stored in `data.Value`
 
