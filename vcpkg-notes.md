@@ -12,6 +12,8 @@
 5. Update git-tree with above generated hash, version-date and port-version in vcpkg/versions/<initial of package_name>/package_name.json file
 6. commit and push the code the vcpkg code 
 7. Update Aprapipes/base/vcpkg.json file: Change the builtin-baseline with the latest commit ID of vcpkg, also change the vcpkg submodule point to the latest commit.
+8. Also delete buildtrees, downloads, packages folders in ApraPipes/vcpkg/ .
+9. If Above point 8 does not work try to delete archives in C:\Users\developer\AppData\Local\vcpkg\
 
 References: https://devblogs.microsoft.com/cppblog/registries-bring-your-own-libraries-to-vcpkg/
 
