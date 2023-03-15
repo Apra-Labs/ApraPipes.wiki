@@ -1,7 +1,7 @@
 # Upgrade vcpkg port to use thirdparty library.
 1. Open vcpkg/ports/<package_name>/
    * . update the vcpkg_from_github() function in portfile.cmake file 
-      1. In the function update the REPO Name required repo (ex: Apra-Labs/openh264)
+      1. Update the REPO Name with the target repo (ex: Apra-Labs/openh264)
       2. Update REF to the required commit to extract the source code .
       3. calcaulate sha512 value for the above commit.
       4. changes the HEAD_REF to the target branch name of given repo.
