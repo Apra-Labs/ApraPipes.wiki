@@ -4,7 +4,7 @@
 2. In the vidpipe folder add the files vidpipe.c and corresponding CMakeList of vidpipe.
 3. Edit the file baresip/cmake/modules.cmake and append "vidpipe" in set(MODULES).
 
-### Build Baresip in thirdparty folder
+### Build Baresip with added module
 1. Run the corresponding script files for lib_re and baresip libraries in thirdparty folder.
 2. Run baresip in home and verify build. The account, contacts, config files can be found by doing cd .baresip/ in home dir.
 
