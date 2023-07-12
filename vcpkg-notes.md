@@ -33,4 +33,4 @@ References: https://devblogs.microsoft.com/cppblog/registries-bring-your-own-lib
 7. Do not try to point the path to anywhere in vcpkg directory in aprapipes. 
 
 Reference :
-https://decovar.dev/blog/2022/10/30/cpp-dependencies-with-vcpkg/#cmake-wrapper
+https://decovar.dev/blog/2022/10/30/cpp-dependencies-with-vcpkg
