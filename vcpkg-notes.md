@@ -1,5 +1,5 @@
 #VCPKG Basics
- The About vcpkg and its sub sections in reference 2 provide a good introduction to understand vcpkg port structure, versions, and triplets.
+ The About vcpkg and its sub sections in reference-1 provide a good introduction to understand vcpkg port structure, versions, and triplets.
 
 # Upgrade vcpkg port to use thirdparty library. [The library exists in vcpkg package directory]
 1. Open vcpkg/ports/<package_name>/
