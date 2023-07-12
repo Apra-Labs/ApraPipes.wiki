@@ -18,8 +18,8 @@
 References: https://devblogs.microsoft.com/cppblog/registries-bring-your-own-libraries-to-vcpkg/
 
 # Upgrade vcpkg port to use novel thirdparty library. [The library does not exist in vcpkg package directory]
-1. If the library is not a package in vcpkg directory then follow these steps. You need to write the portfile and json files for this.
-2. Lookup the general format of portfile in the reference given and write one for the library. Similarly also add a vcpkg.json file.
+1. If the library is not a package in vcpkg directory then follow these steps. You need to write the portfile and json file.
+2. Lookup the general format of portfile in the reference given and write one for the library.Add a vcpkg.json file.
 3. Fork the library repository in ApraLabs and create a branch (forApraPipes) and point the portfile to it. This is to keep main synced with original repo and also facilitates dependency issues.
 4. Then follow the same steps as for a library in vcpkg directory. (above section)
 
