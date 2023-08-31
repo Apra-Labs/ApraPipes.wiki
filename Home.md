@@ -6,3 +6,4 @@ Welcome to the ApraPipes wiki!
 
 [[Mp4 notes|Mp4-Notes]]
 
+[[VCPKG notes|vcpkg notes]]
