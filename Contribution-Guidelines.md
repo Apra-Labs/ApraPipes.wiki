@@ -93,8 +93,6 @@ Module properties should be named exactly like this: \<ModuleName\>Props. This w
     */
    int add(int num1, int num2);
 
-   -
-
 * **Documenting Variables**:
    - Use Doxygen-style comments to document important variables, especially if their purpose is not immediately clear from their name or context.
    - Describe the variable's purpose, data type, and any relevant details.
@@ -119,5 +117,5 @@ Module properties should be named exactly like this: \<ModuleName\>Props. This w
   - Create a markdown file on the topic you want to add to the documentation.
   - Add the `.md` file inside `data/gh-pages-assets/pages` .
   - Append the path `./data/gh-pages-assets/pages/<YOUR-FILENAME>.md` at the end of the `INPUT` tag in the `Doxyfile`.
-  - Rebuild the documenation.
+  - Rebuild the documentation using the `build_documentation.sh` script.
  
