@@ -64,3 +64,53 @@ Module properties should be named exactly like this: \<ModuleName\>Props. This w
 * Create pull request from the new branch and assign a reviewer.
 * Update branch from main whenever needed
 * After all checks pass feel free to merge your changes to main
+
+# Doxygen Documentation Guidelines
+* Doxygen [Official Documentation](https://www.doxygen.nl/manual/docblocks.html)
+
+* **Commenting Basics**:
+   - Comment should be written using the Doxygen style.
+   - Use descriptive and meaningful comments to explain the purpose of functions, classes, variables, and complex logic.
+   - Comments should be concise but informative, providing enough context for someone unfamiliar with the code to understand its functionality.
+   - If any generative AI is used to create the comments, use it as a base to setup and then edit / clean up. Usually gen AI comments are local / superficial, so you will have to make sure the idea is described clearly.
+   - Make use of Doxygen tags for all functions and classes. This should not be skipped.
+
+* **Doxygen Tags**:
+   - Doxygen uses special tags to recognize comments and generate documentation. Some common tags include:
+       - `/** ... */` for documenting functions, classes, and variables.
+       - `@brief` for providing a brief description of the item being documented.
+       - `@param` to describe function parameters.
+       - `@return` to describe the return value of a function.
+       - `@code ... @endcode` to include code snippets within comments.
+       - `@note` for additional notes or remarks.
+   - Begin each function with a Doxygen-style comment block. For example -
+   ```cpp
+   /**
+    * @brief Calculate the sum of two numbers.
+    * @param num1 First number.
+    * @param num2 Second number.
+    * @return Sum of num1 and num2.
+    */
+   int add(int num1, int num2);
+
+   -
+
+* **Documenting Variables**:
+   - Use Doxygen-style comments to document important variables, especially if their purpose is not immediately clear from their name or context.
+   - Describe the variable's purpose, data type, and any relevant details.
+
+   ```cpp
+   /// Radius of the circle.
+   double radius;
+
+* **Contributors Responsibilities**:
+   - Raising a PR for a New Module:
+      - Provide an overview comment at the beginning of the module file, describing the purpose and functionality of the module.
+      - Add brief comments for each member functions and member variables.
+      - Follow the above guidelines and add comments for all the necessary functions and variables.
+   - Raising a PR for an Existing Module:
+      - Add comments for updated as well as existing functions.
+      - Follow the above guidelines and add comments for all the necessary functions and variables.
+* **References**:
+  - Please refer to the following [link](https://www.doxygen.nl/manual/docblocks.html) for more examples.
+  - Also refer to the [H264DecoderV4L2Helper](https://github.com/Apra-Labs/ApraPipes/blob/main/base/src/H264DecoderV4L2Helper.cpp) for a complete module example.
