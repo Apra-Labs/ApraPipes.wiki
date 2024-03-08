@@ -114,3 +114,10 @@ Module properties should be named exactly like this: \<ModuleName\>Props. This w
 * **References**:
   - Please refer to the following [link](https://www.doxygen.nl/manual/docblocks.html) for more examples.
   - Also refer to the [H264DecoderV4L2Helper](https://github.com/Apra-Labs/ApraPipes/blob/main/base/src/H264DecoderV4L2Helper.cpp) for a complete module example.
+
+* **Add custom pages to the doxygen documentation**:
+  - Create a markdown file on the topic you want to add to the documentation.
+  - Add the `.md` file inside `data/gh-pages-assets/pages` .
+  - Append the path `./data/gh-pages-assets/pages/<YOUR-FILENAME>.md` at the end of the `INPUT` tag in the `Doxyfile`.
+  - Rebuild the documenation.
+ 
