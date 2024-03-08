@@ -50,14 +50,14 @@ A platform variant should be created in very rare scenario. As far as possible w
 Module properties should be named exactly like this: \<ModuleName\>Props. This will be used in automation very soon
 
  
-# Step to Contribute to apraPipes :- External Contributers
+# Step to Contribute to ApraPipes :- External Contributors
 * Make your own [fork](https://docs.github.com/en/github/collaborating-with-pull-requests/working-with-forks/about-forks)
 * Create a new branch for every feature/module
 * Fetch from [main](https://github.com/Apra-Labs/ApraPipes/) repo and merge to new branch
 * Push new branch to your fork
 * Make new [pull request](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) (PR) from the branch
 
-# Step to Contribute to apraPipes :- Apra Labs Contributers
+# Step to Contribute to ApraPipes :- Apra Labs Contributors
 * Contact code owners to be added as a collaborator
 * Pick up an issue / create an issue and assign it to your self
 * Create a branch from [main](https://github.com/Apra-Labs/ApraPipes/) repo and push your changes in the branch
