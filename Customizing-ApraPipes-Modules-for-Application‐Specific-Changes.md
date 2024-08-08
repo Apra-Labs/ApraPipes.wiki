@@ -19,6 +19,6 @@ Keep the custom logic confined to the application-specific wrapper to prevent un
 Example:
 If the Mp4ReaderModuleClass in ApraPipes needs to produce data in a specific way for your application, you should:
 
-Create a wrapper class: App_Mp4ReaderSource.
+Create a wrapper class: App_Mp4ReaderSource on the application side.
 Override the produce method within App_Mp4ReaderSource to introduce the desired behavior.
 Ensure other methods of the Mp4ReaderModuleClass remain untouched unless required by the application.
